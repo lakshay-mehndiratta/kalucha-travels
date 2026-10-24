@@ -77,7 +77,7 @@ export default function Footer() {
             <ul className="list-none">
               {serviceLinks.map((label) => (
                 <li key={label} className="mb-2.5 text-[13.5px]">
-                  <Link href="#services" className="hover:text-orange transition-colors">
+                  <Link href="/#services" className="hover:text-orange transition-colors">
                     {label}
                   </Link>
                 </li>
