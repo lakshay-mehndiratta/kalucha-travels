@@ -6,7 +6,7 @@ import {
 } from "react-icons/fa6";
 
 const stats = [
-  { icon: FaPassport, value: "150+", label: "Visa Approved Monthly" },
+  { icon: FaPassport, value: "150+", label: "Visas Approved Monthly" },
   { icon: FaMedal, value: "5+", label: "Years of Experience" },
   { icon: FaEarthAmericas, value: "100+", label: "Destinations Worldwide" },
   { icon: FaUsers, value: "5000+", label: "Happy Customers" },
