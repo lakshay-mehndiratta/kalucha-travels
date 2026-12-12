@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
         <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-600">
           <li>Name and contact details, including email address and phone number.</li>
           <li>Travel preferences, destinations, travel dates, and enquiry details.</li>
-          <li>Information required to respond to flight and holiday package enquiries.</li>
+          <li>Information required to respond to flight enquiries.</li>
           <li>
             Information and documents you choose to submit for visa assistance,
             which may include passport or other identity details.

@@ -9,14 +9,14 @@ import {
 
 const steps = [
   {
-    icon: FaComments,
-    title: "Consultation",
-    description: "Share your travel plans with our experts.",
-  },
-  {
     icon: FaLocationDot,
     title: "Choose Destination",
     description: "Pick your dream destination — we guide you.",
+  },
+  {
+    icon: FaComments,
+    title: "Consultation",
+    description: "Share your travel plans with our experts.",
   },
   {
     icon: FaFileLines,

@@ -11,14 +11,12 @@ const quickLinks = [
   { href: "/", label: "Home" },
   { href: "/#about", label: "About Us" },
   { href: "/#services", label: "Visa Services" },
-  { href: "#packages", label: "Holiday Packages" },
   { href: "/destinations", label: "Destinations" },
   { href: "/#contact", label: "Contact Us" },
 ];
 
 const serviceLinks = [
   "Visa Assistance",
-  "Holiday Packages",
   "Flight Booking",
   "Hotel Booking",
   "Cruise Booking",

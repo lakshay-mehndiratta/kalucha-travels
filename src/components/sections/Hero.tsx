@@ -41,11 +41,11 @@ export default function Hero() {
           Phagwara to the world.
         </p>
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-3.5 mb-10 lg:mb-14">
-          <Button href="/flights" variant="primary" className="w-full sm:w-auto justify-center">
-            Book Flights →
+          <Button href="/visa-application" variant="primary" className="w-full sm:w-auto justify-center">
+            Apply for Visa →
           </Button>
-          <Button href="#packages" variant="outline-light" className="w-full sm:w-auto justify-center">
-            Explore Packages →
+          <Button href="/flights" variant="outline-light" className="w-full sm:w-auto justify-center">
+            Book Flights →
           </Button>
         </div>
 
