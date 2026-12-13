@@ -3,6 +3,13 @@ import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import VisaApplicationForm from "@/components/visa/VisaApplicationForm";
+import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
+
+export const metadata: Metadata = {
+  title: "Visa Application | Kalucha Travels",
+  description: "Apply for your visa with Kalucha Travels.",
+  alternates: { canonical: "/visa-application" },
+};
 
 export default function VisaApplicationPage() {
   return (

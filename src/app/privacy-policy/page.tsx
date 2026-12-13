@@ -5,8 +5,8 @@ import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Kalucha Travels",
-  description:
-    "Learn how Kalucha Travels collects, uses, and protects your personal information.",
+  description: "Learn how we collect, use, and protect your personal information.",
+  robots: { index: false, follow: true },
 };
 
 export default function PrivacyPolicyPage() {

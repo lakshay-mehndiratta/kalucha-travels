@@ -5,8 +5,8 @@ import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions | Kalucha Travels",
-  description:
-    "Read the terms and conditions for using Kalucha Travels' website and travel services.",
+  description: "Read our terms and conditions before using our travel services.",
+  robots: { index: false, follow: true },
 };
 
 export default function TermsAndConditionsPage() {

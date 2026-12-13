@@ -3,6 +3,13 @@ import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import FlightBookingForm from "@/components/flights/FlightBookingForm";
+import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
+
+export const metadata: Metadata = {
+  title: "Flights | Kalucha Travels",
+  description: "Book your next flight with Kalucha Travels.",
+  alternates: { canonical: "/flights" },
+};
 
 export default function FlightsPage() {
   return (

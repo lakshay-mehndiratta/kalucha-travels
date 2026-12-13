@@ -9,9 +9,39 @@ import FAQ from "@/components/sections/FAQ";
 import CTABanner from "@/components/sections/CTABanner";
 import Footer from "@/components/layout/Footer";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  name: "Kalucha Travels",
+  url: "https://www.kaluchatravels.com/",
+  logo: "https://www.kaluchatravels.com/favicon.ico", // replace with a real logo URL, ideally 112x112+ PNG
+  email: "info@kaluchatravels.com",
+  telephone: "+91-92160-44112",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Mandi Road, Gandhi Chowk, Sharki",
+    addressLocality: "Phagwara",
+    addressRegion: "Punjab",
+    postalCode: "144401",
+    addressCountry: "IN",
+  },
+  sameAs: [
+    "https://www.facebook.com/kaluchatravels/",
+    "https://www.instagram.com/kalucha_travels/",
+    "https://www.linkedin.com/company/kalucha-travels/",
+  ],
+};
+
 export default function Home() {
   return (
-    <main>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+      <main>
       <Hero />
       <WhyUs />
       <Services />
@@ -23,5 +53,6 @@ export default function Home() {
       <CTABanner />
       <Footer />
     </main>
+    </>
   );
 }
