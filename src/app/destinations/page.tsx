@@ -5,6 +5,13 @@ import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import SafeImage from "@/components/ui/SafeImage";
+import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
+
+export const metadata: Metadata = {
+  title: "Destinations | Kalucha Travels",
+  description: "Explore holiday destinations and packages from Kalucha Travels.",
+  alternates: { canonical: "/destinations" },
+};
 
 export default async function AllDestinationsPage() {
   const destinations = await prisma.destination.findMany({
@@ -21,7 +28,7 @@ export default async function AllDestinationsPage() {
   return (
     <>
       <Header />
-      <main className="bg-cream py-14">
+      <main className="flex-1 bg-cream py-14">
         <Container>
           <div className="text-center mb-10">
             <Eyebrow className="justify-center">All Destinations</Eyebrow>
